@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+
+    color: white;
+
+    font-family: "Segoe UI",sans-serif;    
+}
+
+
+
+.glass-card {
+  background: rgba(255,255,255,0.08);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  padding:  1rem 1.5rem;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.3);
+
+  overflow: hidden;
+}
+
+.btn-custom {
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: .3s;
+}
+
+.btn-custom:hover {
+  transform: translateY(-3px);
+}
+
+
+
+header {
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+}
+
+footer {
+  background: rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+}
+
+input {
+  border-radius: 12px !important;
+}
+
+.display-4 {
+  font-weight: 800;
+}
+
+
+
+
+
+.info-card:hover {
+
+  transform: translateY(-8px);
+
+}
+
+
+.display-counter {
+
+  font-size: 3rem;
+
+  font-weight: 800;
+
+  margin-bottom: 0;
+
+  text-shadow:
+    0 5px 20px rgba(255,255,255,.2);
+}
+
+/*
+.info-card{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  min-height:120px;
+}
+*/
+
+.info-card {
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+  min-height:60px;
+
+  background: rgba(255,255,255,.08);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+
+  padding: 1rem;
+
+  text-align: center;
+
+  transition: all .3s ease;
+
+  /*height: 100%;*/
+
+  overflow-wrap: break-word;
+}
+
+
+.info-card p {
+  overflow-wrap: break-word;
+}
+
+.info-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+}
+
+.btn {
+
+  transition: all .3s ease;
+}
+
+.btn:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+}
+
+
+
+.welcome-badge {
+  display: inline-block;
+  padding: .75rem 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+
+
+
+
+
+@media (max-width: 576px) {
+
+  .header {
+    flex-direction: column;
+  }
+
+  .view-btn {
+    padding: 10px;
+  }
+
+  .display-5 {
+    font-size: 2rem;
+  }
+
+  .welcome-badge {
+    font-size:1.2rem;
+    padding:.5rem .75rem;
+  }
+
+}
